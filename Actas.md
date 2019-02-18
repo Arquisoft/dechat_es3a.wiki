@@ -20,4 +20,11 @@ Durante la segunda reunión del grupo, nos hemos informado sobre como usar ascii
    - Christian -> "Architecture constraints" y "Technical risks"
    - Javier -> "Quality scenarios"
 
-Tras informarnos más sobre el proyecto hemos decidido que no vamos a usar neo4j dado que los datos se almacenan en los PODs de SOLID. También hemos decidido usar el framework Angular en vez de NodeJS
+Tras informarnos más sobre el proyecto hemos decidido que no vamos a usar neo4j dado que los datos se almacenan en los servidores de PODs de SOLID. También hemos decidido usar el framework Angular en vez de NodeJS.
+Cerramos acta.
+
+## Acta 3 - 18/02/2019
+Asistentes: Javier González, Pablo González, Alberto Jove, Carlos Menchaca y Christian G. Rodríguez.
+
+Durante la tercera reunión de grupo, esta vez ya en la clase de prácticas, hemos hablado con el profesor de laboratorio y hemos llegado al acuerdo de que podríamos hacer algún punto más de la documentación, aunque no sea por completo, como por ejemplo, el punto 5, que no estaba asignado antes, pero que ahora lo va realizar Carlos Menchaca. 
+Cerramos acta.
