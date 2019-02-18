@@ -1,4 +1,3 @@
-# ACTAS
 ## Acta 1 - 11/02/2019
 
 Asistentes:
