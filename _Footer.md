@@ -1,4 +1,3 @@
-# ACTAS
 ## Acta 2 - 17/02/2019
 Asistentes: Pablo González, Alberto Jove, Carlos Menchaca y Christian Rodríguez.
 
